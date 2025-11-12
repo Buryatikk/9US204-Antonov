@@ -1,0 +1,78 @@
+body {
+    background-color: #808080;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    background-color: #f0f0f0;
+    width: 400px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 2px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: blue;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: default;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid blue;
+    border-radius: 2px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn-cancel {
+    background-color: red;
+}
+
+.btn-reset {
+    background-color: gray;
+}
+
+.btn-submit {
+    background-color: blue;
+}
+
+.success {
+    display: none;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+    color: green;
+}
